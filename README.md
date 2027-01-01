@@ -2,6 +2,8 @@
 
 A cozy cartoon coffee shop puzzle game that runs in your browser.
 
+**[Play Brewberry Bay](https://vanuzzo30.github.io/brewberry-bay/)**
+
 ![A shift in progress: cups on a belt, trays on the counter and a pile of trays below](screenshots/shift.jpg)
 
 ## How to play
